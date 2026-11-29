@@ -24,6 +24,7 @@ Feature-complete and merged into `dev`: auth (login, signup + email OTP, forgot/
 
 | Path | Covers |
 |---|---|
+| `README.md` | Public repo front page (SEO): summary, features, stack, setup, scripts, doc index |
 | `AGENTS.md` | Agent notes |
 | `PROJECT_STRUCTURE.md` | Current file layout |
 | `readme/ARCHITECTURE.md` | Rendering, app vs website, route areas + role homes, auth, state, live, PWA, deploy |
