@@ -88,6 +88,10 @@ npm run dev                  # http://localhost:3002
 
 Environment variables (names only, see `.env.example`): `NEXT_PUBLIC_API_URL`, `NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_WEBSITE_URL`, `NEXT_PUBLIC_IMAGE_ORIGINS`, `NEXT_PUBLIC_UPLOADS_BASE_URL`, `JWT_SECRET`. `JWT_SECRET` must equal the API's `JWT_SECRET`, or every login cookie is rejected. Details: [readme/flows/deployment.md](readme/flows/deployment.md).
 
+### Demo data
+
+Demo members and auctions come from the [bids-api](https://github.com/sale-shubham/bids-api) repo. Run `npm run seed:demo` there for the full data set, or `npm run seed:demo:live` to add fresh live and upcoming auctions when the old ones have expired. Demo images are served from `https://picsum.photos`, so keep that origin in `NEXT_PUBLIC_IMAGE_ORIGINS` (`.env.example` includes it).
+
 ## Scripts
 
 | Command | What it does |
